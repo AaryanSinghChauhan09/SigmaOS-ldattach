@@ -34,3 +34,8 @@ cargo fmt --check
 - `-p` intropause is C `int` — `4294967295` wraps to -1 and passes
   the `>10` check (`sleep` of a huge unsigned).
 - Byte-oriented diagnostics: non-UTF8 argv prints raw bytes.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-ldattach-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
+- Also load `.agents/skills/sigmaos-debian-mint-parity/SKILL.md`, `.agents/skills/sigmaos-testing-and-verification/SKILL.md`, and `.agents/skills/sigmaos-docs-wiki-and-security/SKILL.md`.
