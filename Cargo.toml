@@ -1,0 +1,25 @@
+[package]
+name = "sigmaos-ldattach"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS component: ldattach — attach a line discipline to a serial line (util-linux port)"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-ldattach"
+license = "GPL-3.0-or-later"
+keywords = ["sigmaos", "os", "ldattach", "tty", "line-discipline"]
+categories = ["os"]
+publish = false
+
+[lib]
+name = "sigmaos_ldattach"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[dependencies]
+libc = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

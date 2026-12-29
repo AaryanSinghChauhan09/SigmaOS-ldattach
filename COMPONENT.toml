@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-ldattach"
+version = "0.1.0"
+description = "ldattach — attach a line discipline to a serial line (util-linux port)"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-ldattach"
+
+[contract]
+provides = ["sigmaos-ldattach"]
+depends_on = []
+
+[maturity]
+level = "stable"
+tested = true
