@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-ldattach
+# STATUS — SigmaOS-SigmaOS-ldattach
 
 - Port of util-linux 2.41.3 `sys-utils/ldattach.c` (489 lines) plus
   the Ubuntu patch `ldattach-Allow-changing-the-MTU-for-GSM0710-
