@@ -14,7 +14,6 @@ const IF_IGNBRK: i32 = 0o1;
 const IF_IGNPAR: i32 = 0o4;
 const IF_ICRNL: i32 = 0o400;
 const IF_IXON: i32 = 0o2000;
-const IF_IXANY: i32 = 0o4000;
 const IF_IXOFF: i32 = 0o10000;
 const IF_IUTF8: i32 = 0o40000;
 
@@ -85,13 +84,15 @@ fn my_cfsetspeed_gnu42_semantics() {
     let mut t2: libc::termios = unsafe { std::mem::zeroed() };
     t2.c_cflag = 0x8000f;
     assert_eq!(my_cfsetspeed(&mut t2, 115200), 0);
-    assert_eq!(t2.c_cflag, (0x8000f & 0xeff0eff0) | 0x1002 | (0x1002 << 16));
+    let masked2 = 0x8000f & 0xeff0eff0;
+    assert_eq!(t2.c_cflag, masked2 | 0x1002 | (0x1002 << 16));
 
     // Non-mapped speed -> BOTHER idx 0x1000.
     let mut t3: libc::termios = unsafe { std::mem::zeroed() };
     t3.c_cflag = 0xf;
     assert_eq!(my_cfsetspeed(&mut t3, 12345), 0);
-    assert_eq!(t3.c_cflag, (0xf & 0xeff0eff0) | 0x1000 | (0x1000 << 16));
+    let masked3 = 0xf & 0xeff0eff0;
+    assert_eq!(t3.c_cflag, masked3 | 0x1000 | (0x1000 << 16));
     assert_eq!(t3.c_ispeed, 12345);
 
     // Zero speed -> idx 0.
