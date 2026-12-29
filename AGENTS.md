@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-SigmaOS-ldattach
+# AGENTS.md — SigmaOS-ldattach
 
 ## Build & Test
 

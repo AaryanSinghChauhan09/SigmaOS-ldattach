@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-ldattach
+# SigmaOS-ldattach
 
 `ldattach` — attach a line discipline to a serial line. Faithful Rust
 port of the util-linux `ldattach(8)` tool (2.41.3 + the Ubuntu
