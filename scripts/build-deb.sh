@@ -80,10 +80,10 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
-Description: sigmaos-ldattach attaches a line discipline to a serial line,
- enabling packet protocols (PPP, SLIP, AX.25, 6pack, GIGI, MASC,
- HCI, NFC) over tty devices. Faithful port of util-linux
- ldattach(8).
+Description: Attach a line discipline to a serial line
+ sigmaos-ldattach is a faithful port of util-linux ldattach(8):
+ attach a terminal line discipline to a serial device with
+ baud-rate, parity, and flow-control options.
 EOF
 
 mkdir -p "$OUT"
