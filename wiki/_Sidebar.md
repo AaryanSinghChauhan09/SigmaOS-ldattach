@@ -1,6 +1,7 @@
 ## SigmaOS-ldattach
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-ldattach — Development Plan
 - [ldattach_Wiki](ldattach_Wiki.md) — SigmaOS-ldattach Component Wiki
 
 ## Fleet
